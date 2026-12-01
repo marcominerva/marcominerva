@@ -54,7 +54,7 @@ I have been using .NET since its first introduction. Today I proudly live in Tag
   <summary>:zap: Recent GitHub Activities</summary>
   
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#109](https://github.com/marcominerva/MinimalHelpers/issues/109) in [marcominerva/MinimalHelpers](https://github.com/marcominerva/MinimalHelpers)
+1. ❗ Opened issue [#109](https://github.com/marcominerva/MinimalHelpers/issues/109) in [marcominerva/MinimalHelpers](https://github.com/marcominerva/MinimalHelpers)
 <!--END_SECTION:activity-->
 
 </details>
