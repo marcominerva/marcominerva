@@ -54,7 +54,7 @@ I have been using .NET since its first introduction. Today I proudly live in Tag
   <summary>:zap: Recent GitHub Activities</summary>
   
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#2298](https://github.com/ag-ui-protocol/ag-ui/pull/2298#issuecomment-7274097659) in [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)
+1. 🔒 Closed issue [#109](https://github.com/marcominerva/MinimalHelpers/issues/109) in [marcominerva/MinimalHelpers](https://github.com/marcominerva/MinimalHelpers)
 <!--END_SECTION:activity-->
 
 </details>
