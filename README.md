@@ -54,7 +54,7 @@ I have been using .NET since its first introduction. Today I proudly live in Tag
   <summary>:zap: Recent GitHub Activities</summary>
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#39936](https://github.com/dotnet/efcore/issues/39936) in [dotnet/efcore](https://github.com/dotnet/efcore)
+1. 🗣 Commented on [#205](https://github.com/marcominerva/SimpleAuthentication/pull/205#issuecomment-7486856212) in [marcominerva/SimpleAuthentication](https://github.com/marcominerva/SimpleAuthentication)
 <!--END_SECTION:activity-->
 
 </details>
