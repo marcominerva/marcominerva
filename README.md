@@ -54,7 +54,7 @@ I have been using .NET since its first introduction. Today I proudly live in Tag
   <summary>:zap: Recent GitHub Activities</summary>
   
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#8034](https://github.com/dotnet/extensions/issues/8034) in [dotnet/extensions](https://github.com/dotnet/extensions)
+1. ❗ Opened issue [#8034](https://github.com/dotnet/extensions/issues/8034) in [dotnet/extensions](https://github.com/dotnet/extensions)
 <!--END_SECTION:activity-->
 
 </details>
