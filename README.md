@@ -39,11 +39,11 @@ I have been using .NET since its first introduction. Today I proudly live in Tag
 ### 📺 Latest YouTube Videos
 
 <!-- YOUTUBE:START -->
+- [Live Coding: le novità di Entity Framework Core 11](https://www.youtube.com/watch?v=087CIydj-Sk)
 - [Live Coding: le novità di ASP.NET Core 11](https://www.youtube.com/watch?v=TkmaQmqHMp8)
 - [Live Coding: le novità di C# 15](https://www.youtube.com/watch?v=cRbGHWBLGrY)
 - [Live Coding: alla scoperta di OpenTelemetry](https://www.youtube.com/watch?v=IOaxzh8PKuY)
 - [Live Coding: creare agenti personalizzati con Microsoft Agent Framework](https://www.youtube.com/watch?v=UBJxpcHtGf0)
-- [Live Coding: alla scoperta di AG-UI](https://www.youtube.com/watch?v=jus1uoqKlDY)
 <!-- YOUTUBE:END -->
 
 ➡️ [more videos...][youtube]
